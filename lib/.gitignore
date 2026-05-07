@@ -1,0 +1,29 @@
+# المجلدات الناتجة عن التشغيل (توفير مساحة ضخم)
+build/
+dist/
+out/
+bin/
+obj/
+
+# المكتبات الجاهزة (تحمل تلقائياً)
+node_modules/
+.dart_tool/
+.packages
+.pub-cache/
+venv/
+env/
+
+# إعدادات البرامج الشخصية
+.vscode/
+.idea/
+*.iml
+
+# ملفات النظام
+.DS_Store
+Thumbs.db
+
+# ملفات الحماية (كلمات السر)
+.env
+*.log
+/windows/flutter/ephemeral/
+/windows/flutter/generated_plugins.cmake
